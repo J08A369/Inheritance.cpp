@@ -24,7 +24,6 @@ public:
         cout << "Salary : " << this->salary << endl;
     }
 };
-
 class Manager : public Employee
 {
     double bonus;
@@ -51,7 +50,6 @@ public:
         cout << endl;
     }
 };
-
 class Engineer : public Employee
 {
     double overtime;
@@ -69,7 +67,6 @@ public:
     {
         return salary + (overtime * overtimeRate);
     }
-
     void get_engineer()
     {
         cout << "Engineer ID : " << this->id << endl;
